@@ -1,10 +1,10 @@
 :root { color-scheme: light; --m: clamp(20px, 3.7vw, 56px); --gap: 14px; --w: 1340px; }
 * { box-sizing: border-box; margin: 0; min-width: 0; }
 body { background: #fff; color: #000; font: 16px/1.45 "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-text-size-adjust: 100%; }
-/* one page width and margin for everything */
+/* one page width and margin for the content; the top and bottom bars go to the edges of the screen */
 body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
-body > * { width: 100%; max-width: calc(var(--w) + 2 * var(--m)); margin-inline: auto; }
-main { flex: 1; }
+body > * { width: 100%; }
+main { flex: 1; max-width: calc(var(--w) + 2 * var(--m)); margin-inline: auto; }
 img { display: block; width: 100%; height: auto; }
 a { color: inherit; text-decoration: none; }
 a:hover h2, header a:hover, footer a:hover, .link a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
